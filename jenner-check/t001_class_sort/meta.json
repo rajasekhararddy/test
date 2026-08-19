@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_class_sort",
+  "source_file": "saspgmgit.sas",
+  "source_blob_sha": "1b5fa4cddc34cc3c008c79b4ad02c96fb3dd26c3",
+  "source_commit": "05e3d1ed0dae5a2a7d68db6bb0ce6e3dc9891851",
+  "notes": "Byte-identical copy of the repo's only SAS script: a DATA step reading sashelp.class, adding a temp_filed character variable, then an in-place PROC SORT (no DATA=, sorts _LAST_). Fully self-contained against SAS's built-in sashelp.class sample library -- no substitution needed."
+}
