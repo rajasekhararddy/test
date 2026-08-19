@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T08:08:00Z",
+  "_captured_run_id": "r_6cc36607c0744d479b82321c32bd5caf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 19 rows from sashelp.class.",
+    "NOTE: Wrote test1 (19 rows, 6 columns).",
+    "NOTE: PROC SORT statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
